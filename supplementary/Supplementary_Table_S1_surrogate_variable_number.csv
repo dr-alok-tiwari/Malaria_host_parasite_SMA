@@ -1,0 +1,4 @@
+baseline_n_FDR_lt_0.05,n_surrogate_variables,n_FDR_lt_0.05,spearman_rho_vs_baseline,baseline_significant_retaining_direction,baseline_significant_evaluable,significant_in_both
+1623,1,1407,0.9315,1623,1623,1250
+1623,2,1605,0.8995,1623,1623,1157
+1623,3,1873,0.8821,1623,1623,1229

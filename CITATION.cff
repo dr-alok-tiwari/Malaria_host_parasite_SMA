@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived result tables, please cite the manuscript below."
+title: "Participant-matched host-Plasmodium falciparum transcriptomics in pediatric severe malarial anemia: analysis code"
+abstract: >-
+  Analysis code, metadata and derived result tables for a participant-matched
+  reanalysis of public host and Plasmodium falciparum transcriptomes from Kenyan
+  children with and without severe malarial anemia.
+type: software
+license: MIT
+version: 1.0.0
+date-released: "2026-10-14"
+authors:
+  - family-names: Tiwari
+    given-names: Alok
+    affiliation: "Big Data Analytics, Goa Institute of Management, Goa, India"
+  - family-names: Kumari
+    given-names: Rohini
+    affiliation: "Centre of Bioinformatics, IIDS, University of Allahabad, India"
+  - family-names: Doss
+    given-names: George Priya
+    affiliation: "Laboratory of Integrative Genomics, Vellore Institute of Technology, Vellore, India"
+  - family-names: Mishra
+    given-names: Divya
+    orcid: "https://orcid.org/0000-0003-2127-6113"
+    affiliation: "School of Biosciences, Engineering and Technology, VIT Bhopal University, India"
+keywords:
+  - severe malarial anemia
+  - Plasmodium falciparum
+  - dual transcriptomics
+  - reproducible analysis
